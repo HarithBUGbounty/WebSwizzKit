@@ -1,0 +1,113 @@
+{
+  "general": {
+    "user_agent": "WebSwizzKit/1.0",
+    "http_timeout": 10,
+    "threads": 20
+  },
+  "paths": {
+    "nmap": "nmap",
+    "msfrpcd": "msfrpcd",
+    "evilwinrm": "evil-winrm",
+    "mr_holmes": "",
+    "patator": "patator",
+    "mimikatz": "",
+    "hashcat": "hashcat",
+    "ps2exe": "",
+    "mingw": "x86_64-w64-mingw32-gcc",
+    "wix": "candle",
+    "web_tools": {
+      "subfinder": "subfinder",
+      "recon_ng": "recon-ng",
+      "katana": "katana",
+      "ffuf": "ffuf",
+      "wfuzz": "wfuzz",
+      "nuclei": "nuclei",
+      "nikto": "nikto",
+      "wapiti": "wapiti",
+      "sqlninja": "sqlninja",
+      "commix": "commix",
+      "whatweb": "whatweb",
+      "wafw00f": "wafw00f"
+    }
+  },
+  "msfrpc": {
+    "host": "127.0.0.1",
+    "port": 55552,
+    "user": "msf",
+    "pass": ""
+  },
+  "wordlists": {
+    "users": "wordlists/users.txt",
+    "passwords": "wordlists/passwords.txt",
+    "dirs": "wordlists/dirs.txt",
+    "rules": "wordlists/rules.txt",
+    "wfuzz": "wordlists/dirs.txt",
+    "ffuf": "wordlists/dirs.txt",
+    "nuclei_templates": ""
+  },
+  "exploit": {
+    "auto": true,
+    "auxiliary_auto": true,
+    "jitter_ms": 0,
+    "max_concurrent": 1,
+    "scope": []
+  },
+  "web": {
+    "tool_timeout": 120,
+    "wapiti_level": 1,
+    "nikto_maxtime": 300
+  },
+  "dos": {
+    "default_threads": 200,
+    "default_duration": 60,
+    "syn_spoof": false
+  },
+  "cf_bypass": {
+    "detect_timeout": 10,
+    "origin_sources": [
+      "crt.sh",
+      "dnsdumpster",
+      "hackertarget"
+    ],
+    "alt_ports": [
+      8443,
+      2053,
+      2083,
+      2087,
+      2096,
+      8080,
+      8880
+    ],
+    "vectors": "auto"
+  },
+  "shell": {
+    "timeout": 30,
+    "session_poll": 2,
+    "hoaxshell_port": 8080,
+    "hoaxshell_interval": 5
+  },
+  "keylogger": {
+    "lhost": "0.0.0.0",
+    "lport": 8080,
+    "interval_ms": 50,
+    "persistence": "none",
+    "amsi_bypass": true
+  },
+  "winrm": {
+    "ports": [
+      5985,
+      5986
+    ],
+    "ssl_verify": false,
+    "timeout": 15
+  },
+  "osint": {
+    "mr_holmes_proxy": "",
+    "mr_holmes_timeout": 60
+  },
+  "output": {
+    "dir": "output",
+    "loot_dir": "loot",
+    "audit_log": "output/audit.log"
+  }
+}
