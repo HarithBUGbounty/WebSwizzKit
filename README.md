@@ -1,4 +1,6 @@
-# WebSwizzKit
+# Announcement 4:58 AM 12/24/2026
+### Respected penetration tester and user this tool is released but not 100% complete and some of the stuff is still under development hopefully this helpful and thank you for you patience because this tool is on version 0.1 newly release so there might be problem anyways thank you for you patience.
+# WebSwizzKit V0.1
 
 Autonomous security assessment toolkit for Kali Linux — one menu, twelve lanes. Web vulnerability scanning, exploitation, DoS testing, OSINT, credential attacks, and reporting.
 
